@@ -1,17 +1,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Ettore Rocchi - Health Researcher at IRCCS Sant'Orsola. Physics background, biomedical mission.">
+  <img src="assets/banner-light.svg" width="100%" alt="Ettore Rocchi, PhD - Health Researcher at IRCCS Sant'Orsola. Physics background, biomedical mission.">
 </picture>
 
 <p align="center">
-  <a href="https://ettorerocchi.github.io"><img src="https://img.shields.io/badge/Website-EttoreRocchi.github.io-2E7D32?style=flat&logo=githubpages&logoColor=white" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/ettore-rocchi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://bsky.app/profile/ettorerocchi.bsky.social"><img src="https://img.shields.io/badge/Bluesky-0285FF?style=flat&logo=bluesky&logoColor=white" alt="Bluesky"></a>
-  <a href="mailto:ettore.rocchi@aosp.bo.it"><img src="https://img.shields.io/badge/Email-ettore.rocchi%40aosp.bo.it-grey?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://ettorerocchi.github.io"><img src="https://img.shields.io/badge/Website-2C3E6B?style=flat&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME0xMiAyYTE1LjMgMTUuMyAwIDAgMSA0IDEwIDE1LjMgMTUuMyAwIDAgMS00IDEwIDE1LjMgMTUuMyAwIDAgMS00LTEwIDE1LjMgMTUuMyAwIDAgMSA0LTEweiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/ettore-rocchi/"><img src="https://img.shields.io/badge/LinkedIn-2C3E6B?style=flat&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjUgMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyNXpNNy4xMTkgMjAuNDUySDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://bsky.app/profile/ettorerocchi.bsky.social"><img src="https://img.shields.io/badge/Bluesky-2C3E6B?style=flat&logo=bluesky&logoColor=white" alt="Bluesky"></a>
+  <a href="mailto:ettore.rocchi@aosp.bo.it"><img src="https://img.shields.io/badge/Email-2C3E6B?style=flat&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iMiIgeT0iNCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE2IiByeD0iMiIvPjxwYXRoIGQ9Im0yMiA2LTEwIDdMMiA2Ii8%2BPC9zdmc%2B&logoColor=white" alt="Email"></a>
   <br>
-  <a href="https://scholar.google.com/citations?user=MKHoGnQAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=Google-Scholar&logoColor=white" alt="Google Scholar"></a>
-  <a href="https://orcid.org/0000-0002-7612-2819"><img src="https://img.shields.io/badge/ORCID-0000--0002--7612--2819-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID"></a>
-  <a href="https://www.scopus.com/authid/detail.uri?authorId=57220152522"><img src="https://img.shields.io/badge/Scopus-E9711C?style=flat&logo=Scopus&logoColor=white" alt="Scopus"></a>
+  <a href="https://scholar.google.com/citations?user=MKHoGnQAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-2C3E6B?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
+  <a href="https://orcid.org/0000-0002-7612-2819"><img src="https://img.shields.io/badge/ORCID-2C3E6B?style=flat&logo=orcid&logoColor=white" alt="ORCID"></a>
+  <a href="https://www.scopus.com/authid/detail.uri?authorId=57220152522"><img src="https://img.shields.io/badge/Scopus-2C3E6B?style=flat&logo=scopus&logoColor=white" alt="Scopus"></a>
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 I'm a Health Researcher at IRCCS Sant'Orsola in Bologna, where I develop computational methods to predict antimicrobial resistance, discover patient phenotypes, and make sense of high-dimensional omics data. My work spans MALDI-TOF mass spectrometry, multi-omics integration, genomics, and metagenomics, always with a focus on interpretability and clinical impact. I work in the Computational Genomics Unit, part of the Multi-Omics and Health-Care Data Analytics Unit at Sant'Orsola Hospital, and collaborate closely with Prof. Gastone Castellani's [Physics4MedicineLab](https://github.com/Physics4MedicineLab).
 
-PhD in Health and Technologies (University of Bologna, 2026), supervisor Prof. Gastone Castellani.
+PhD in Health and Technologies (University of Bologna, 2026), thesis: *"Computational algorithms and machine learning frameworks for omics data with focus on antimicrobial resistance"*, supervisor Prof. Gastone Castellani.
 
 ---
 
